@@ -7,7 +7,7 @@ export type NavItem = {
 
 export const site = {
   name: 'Álvaro Valenzuela',
-  headline: 'Software Engineer · AI & Machine Learning',
+  headline: 'Software Engineer',
   tagline: 'Desarrollo sistemas empresariales escalables, pipelines de Machine Learning y aplicaciones impulsadas por LLMs.',
   title: 'Álvaro Valenzuela — Software Engineer | AI & Machine Learning',
   description:

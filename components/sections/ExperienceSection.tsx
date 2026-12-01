@@ -25,7 +25,7 @@ export function ExperienceSection() {
         ))}
       </ol>
 
-      <div className="pt-gutter-lg">
+      {/* <div className="pt-gutter-lg">
         <a
           href={site.links.cv}
           target="_blank"
@@ -38,7 +38,7 @@ export function ExperienceSection() {
             className="h-4 w-4 transition-transform duration-arrow-nudge ease-arrow-nudge group-hover:translate-x-1 group-hover:-translate-y-1"
           />
         </a>
-      </div>
+      </div> */}
     </Section>
   );
 }
