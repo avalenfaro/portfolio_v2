@@ -10,9 +10,11 @@ export function ExperienceSection() {
     <Section id="experience" title="Experience">
       <Label>Experiencia Laboral</Label>
       <ol className="flex flex-col gap-gutter-md">
-        {experience.map((job) => (
+        {experience.map((job, i) => (
           <li key={job.id}>
-            <Entry meta={<Period>{job.period}</Period>}>
+            <Entry 
+              meta={<Period>{job.period}</Period>}
+              timeline={{ first: i === 0, last: i === experience.length - 1 }}>
               <EntryTitle>
                 {job.role} · {job.company}
               </EntryTitle>

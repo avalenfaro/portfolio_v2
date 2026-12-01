@@ -8,9 +8,9 @@ const iconLink =
 
 export function Rail() {
   return (
-    <header className="lg:sticky lg:top-0 lg:flex lg:max-h-screen lg:w-5/12 lg:flex-col lg:justify-between lg:py-24">
+    <header className="lg:sticky lg:top-0 lg:flex lg:max-h-screen lg:w-4/12 lg:flex-col lg:justify-between lg:py-24">
       <div className="flex flex-col gap-gutter-md">
-        <div className="flex flex-col gap-gutter-sm">
+        <div className="flex flex-col gap-gutter-md">
           <h1 className="font-display text-display-lg-mobile lg:text-display-lg text-on-surface text-balance">
             <Link href="/" className="hover:text-primary transition-colors duration-state-change">
               {site.name}
