@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .spotlight-layer {
+    background: radial-gradient(
+      600px at var(--mouse-x, 25%) var(--mouse-y, 20%),
+      rgba(94, 234, 212, 0.06),
+      transparent 80%
+    );
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .spotlight-layer {
+    background: none;
+  }
+}
