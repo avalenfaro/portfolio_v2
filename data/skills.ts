@@ -11,7 +11,7 @@ export const categories: SkillCategory[] = [
     number: "01",
     code: "AI",
     title: "AI & Machine Learning",
-    description: "Aplicación de modelos de aprendizaje automático para sistemas de autoayuda.",
+    description: "Desarrollo de IA para sistemas de autoayuda.",
     skills: [
       "Python",
       "PyTorch",
@@ -37,7 +37,7 @@ export const categories: SkillCategory[] = [
     number: "03",
     code: "SWE",
     title: "Software Engineering",
-    description: "Diseño de soluciones escalables y desarrollo de aplicaciones de alta concurrencia.",
+    description: "Diseño de soluciones escalables y de alta concurrencia.",
     skills: [
       "TypeScript",
       "Node.js",
