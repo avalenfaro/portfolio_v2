@@ -7,7 +7,7 @@ export function AboutSection() {
     <Section id="about" title="About">
       <div className="flex flex-col gap-gutter-md">
         {about.map((paragraph) => (
-          <p key={paragraph} className="font-body text-body-md text-on-surface-variant max-w-prose text-pretty">
+          <p key={paragraph} className="font-body text-body-md text-on-surface-variant max-w-prose text-pretty text-justify">
             <RichText text={paragraph} />
           </p>
         ))}

@@ -22,7 +22,7 @@ export function EntryTitle({ children }: { children: ReactNode }) {
 }
 
 export function EntryText({ children }: { children: ReactNode }) {
-  return <p className="font-body text-body-sm text-on-surface-variant text-pretty">{children}</p>;
+  return <p className="font-body text-body-sm text-on-surface-variant text-pretty text-justify">{children}</p>;
 }
 
 export function Period({ children }: { children: ReactNode }) {
