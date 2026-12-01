@@ -8,7 +8,7 @@ export type NavItem = {
 export const site = {
   name: 'Álvaro Valenzuela',
   headline: 'Software Engineer · AI & Machine Learning',
-  tagline: 'I build scalable enterprise systems, ML pipelines, and LLM-driven applications.',
+  tagline: 'Desarrollo sistemas empresariales escalables, pipelines de Machine Learning y aplicaciones impulsadas por LLMs.',
   title: 'Álvaro Valenzuela — Software Engineer | AI & Machine Learning',
   description:
     'Software Engineer with 6 years of experience, focused on AI, Machine Learning, and LLM-driven applications.',
@@ -22,9 +22,9 @@ export const site = {
 
 /** Para sumar una página nueva: agrega una línea aquí y crea su carpeta en app/(site)/. */
 export const nav: NavItem[] = [
-  { label: 'About', href: '/#about', sectionId: 'about' },
-  { label: 'Experience', href: '/#experience', sectionId: 'experience' },
-  { label: 'Research', href: '/#research', sectionId: 'research' },
-  { label: 'Skills & Education', href: '/#skills', sectionId: 'skills' },
-  { label: 'Projects', href: '/projects' },
+{ label: 'Sobre mí', href: '/#about', sectionId: 'about' },
+{ label: 'Experiencia', href: '/#experience', sectionId: 'experience' },
+{ label: 'Investigación', href: '/#research', sectionId: 'research' },
+{ label: 'Habilidades y formación', href: '/#skills', sectionId: 'skills' },
+{ label: 'Proyectos', href: '/projects' },
 ];

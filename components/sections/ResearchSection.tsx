@@ -2,11 +2,12 @@ import { research } from '@/data/research';
 import { ChipList } from '@/components/ui/ChipList';
 import { Entry, EntryText, EntryTitle } from '@/components/ui/Entry';
 import { Icon } from '@/components/ui/Icon';
-import { Section } from '@/components/ui/Section';
+import { Label, Section } from '@/components/ui/Section';
 
 export function ResearchSection() {
   return (
     <Section id="research" title="Research">
+      <Label>Investigación</Label>
       <div className="flex flex-col gap-gutter-md">
         {research.map((item) => (
           <Entry
@@ -37,7 +38,7 @@ export function ResearchSection() {
                 className="inline-flex items-center gap-gutter-xs font-label text-label-sm text-primary hover:text-on-surface transition-colors duration-state-change"
               >
                 <Icon name="pdf" />
-                Preview Research PDF
+                Ver Investigación en PDF
               </a>
             </div>
           </Entry>

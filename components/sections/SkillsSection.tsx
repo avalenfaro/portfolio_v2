@@ -8,6 +8,7 @@ import { Label, Section } from '@/components/ui/Section';
 export function SkillsSection() {
   return (
     <Section id="skills" title="Skills & Education" className="flex flex-col gap-gutter-xl">
+      <Label>Habilidades</Label>
       <div className="grid sm:grid-cols-2 gap-gutter-lg">
         {skillGroups.map((group) => (
           <article
@@ -21,7 +22,7 @@ export function SkillsSection() {
       </div>
 
       <div className="flex flex-col gap-gutter-md pt-gutter-xl">
-        <Label>Education &amp; Certifications</Label>
+        <Label>Educación y Certificaciones</Label>
         {education.map((item) => (
           <div key={item.institution} className="grid sm:grid-cols-8 gap-gutter-sm items-center">
             <span className="sm:col-span-2">

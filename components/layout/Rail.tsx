@@ -50,7 +50,7 @@ export function Rail() {
           className="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-primary text-on-primary font-label text-label-sm transition-colors duration-state-change ease-state-change hover:bg-on-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary"
         >
           <Icon name="download" />
-          Download CV
+          Descargar CV
         </a>
       </div>
     </header>

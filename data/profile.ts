@@ -1,9 +1,9 @@
 // Usa **texto** para resaltar.
 export const about: string[] = [
-  'I’m a Software Engineer with **6 years of experience** designing and developing full-stack applications, enterprise systems, and data-driven solutions.',
-  'Throughout my career, I have worked on critical software projects involving **high-availability architectures**, operational analytics, recommendation systems, API development, and cloud-native applications across mining and retail operations.',
-  'My professional focus is now centered on **Artificial Intelligence, Machine Learning, and Large Language Models**. I am particularly interested in understanding the mathematical foundations behind these technologies and translating them into reliable, production-ready software.',
+  'Soy Ingeniero de Software con **6 años de experiencia** en el diseño y desarrollo de aplicaciones full-stack, sistemas empresariales y soluciones orientadas al análisis de datos.',
+  'A lo largo de mi carrera, he trabajado en proyectos de software críticos que involucran **arquitecturas de alta disponibilidad**, analítica operacional, sistemas de recomendación, desarrollo de APIs y aplicaciones cloud-native en los sectores de minería y retail.',
+  'Actualmente, mi enfoque profesional está orientado a la **Inteligencia Artificial, Machine Learning y los Modelos de Lenguaje de Gran Escala (LLMs)**. Me interesa especialmente comprender los fundamentos matemáticos detrás de estas tecnologías y transformarlos en soluciones de software confiables y preparadas para entornos productivos.',
 ];
 
 export const closing =
-  'Let’s build something intelligent. Open to opportunities in **AI Engineering**, **Machine Learning**, and **scalable software architectures**.';
+  'Construyamos algo inteligente. Abierto a oportunidades en **Ingeniería de IA**, **Machine Learning** y **arquitecturas de software escalables**.';

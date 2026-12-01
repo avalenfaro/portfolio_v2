@@ -8,11 +8,11 @@ export function Footer() {
   return (
     <footer className="pt-gutter-lg border-t border-outline-variant flex flex-col gap-gutter-sm text-on-surface-variant">
       <p className="font-body text-body-sm max-w-prose text-pretty">
-        <RichText text={closing} /> Reach out via{' '}
+        <RichText text={closing} /> Contactame via{' '}
         <a href={`mailto:${site.email}`} className={link}>
           Email
         </a>{' '}
-        or{' '}
+        o{' '}
         <a href={site.links.linkedin} target="_blank" rel="noreferrer noopener" className={link}>
           LinkedIn
         </a>
