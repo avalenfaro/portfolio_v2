@@ -57,7 +57,7 @@ export function SkillCard({ category }: { category: SkillCategory }) {
         <article className="col-start-1 row-start-1 flex flex-col rounded-2xl border border-white/10 bg-[#19263B] p-7 [backface-visibility:hidden] [transform:rotateY(180deg)]">
           {/* Arriba: título */}
           <div>
-            <h3 className="text-[22px] font-semibold text-white">
+            <h3 className="text-xl font-bold text-white">
               Habilidades técnicas
             </h3>
             <div className="mt-5 border-t border-white/10" />
