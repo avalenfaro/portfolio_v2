@@ -9,7 +9,7 @@ import { SkillCard } from '../ui/SkillCard';
 export function SkillsSection() {
   return (
     <Section id="skills" title="Skills & Education" className="flex flex-col gap-gutter-xl">
-      <Label>Habilidades</Label>
+      <Label>Proyectos Destacados</Label>
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
         {categories.map((category) => (
           <SkillCard key={category.code} category={category} />
