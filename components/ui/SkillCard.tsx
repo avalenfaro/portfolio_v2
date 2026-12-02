@@ -26,11 +26,11 @@ export function SkillCard({ category }: { category: SkillCategory }) {
             {category.number}
           </span>
 
-          <h3 className="mb-2 mt-2.5 text-lg font-semibold text-white">
+          <h3 className="mt-2.5 text-lg font-semibold text-white">
             {category.title}
           </h3>
 
-          <div className="my-5 border-t border-white/10" />
+          <div className="my-4 border-t border-white/10" />
 
           <div className="space-y-5">
             <div>
@@ -57,7 +57,7 @@ export function SkillCard({ category }: { category: SkillCategory }) {
         <article className="col-start-1 row-start-1 flex flex-col rounded-2xl border border-white/10 bg-[#19263B] p-7 [backface-visibility:hidden] [transform:rotateY(180deg)]">
           {/* Arriba: título */}
           <div>
-            <h3 className="text-[22px] font-semibold text-[#36DCC4]">
+            <h3 className="text-[22px] font-semibold text-white">
               Habilidades técnicas
             </h3>
             <div className="mt-5 border-t border-white/10" />

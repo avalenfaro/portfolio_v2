@@ -1,8 +1,4 @@
-import { certifications, education } from '@/data/education';
 import { categories } from '@/data/skills'
-import { Chip, ChipList } from '@/components/ui/ChipList';
-import { Period } from '@/components/ui/Entry';
-import { Icon } from '@/components/ui/Icon';
 import { Label, Section } from '@/components/ui/Section';
 import { SkillCard } from '../ui/SkillCard';
 
