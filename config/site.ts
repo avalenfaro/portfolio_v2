@@ -25,6 +25,7 @@ export const nav: NavItem[] = [
 { label: 'Sobre mí', href: '/#about', sectionId: 'about' },
 { label: 'Experiencia', href: '/#experience', sectionId: 'experience' },
 { label: 'Investigación', href: '/#research', sectionId: 'research' },
-{ label: 'Habilidades y formación', href: '/#skills', sectionId: 'skills' },
+{ label: 'Proyectos Destacados', href: '/#proyectos', sectionId: 'proyectos' },
+{ label: 'Educación', href: '/#education', sectionId: 'education' },
 // { label: 'Proyectos', href: '/projects' },
 ];

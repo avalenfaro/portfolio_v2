@@ -1,3 +1,12 @@
+type SkillCategory = {
+  number: string;
+  code: string;
+  title: string;
+  skills: string[];
+  problem: string;
+  howSolved: string;
+  caseUrl?: string;
+};
 
 export const categories: SkillCategory[] = [
   {
