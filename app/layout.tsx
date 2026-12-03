@@ -3,6 +3,7 @@ import { Inter, JetBrains_Mono } from 'next/font/google';
 import { Spotlight } from '@/components/ui/Spotlight';
 import { site } from '@/config/site';
 import './globals.css';
+import { ChatWidget } from '@/components/ui/chat/ChatWidget';
 
 const inter = Inter({ subsets: ['latin'], variable: '--font-inter', display: 'swap' });
 const mono = JetBrains_Mono({ subsets: ['latin'], variable: '--font-mono', display: 'swap' });
@@ -18,6 +19,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body className="bg-surface text-on-surface font-body antialiased selection:bg-primary-container selection:text-primary">
         <Spotlight />
         {children}
+        <ChatWidget locale='es' />
       </body>
     </html>
   );
