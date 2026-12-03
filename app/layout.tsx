@@ -4,6 +4,7 @@ import { Spotlight } from '@/components/ui/Spotlight';
 import { site } from '@/config/site';
 import './globals.css';
 import { ChatWidget } from '@/components/ui/chat/ChatWidget';
+import { Analytics } from "@vercel/analytics/next"
 
 const inter = Inter({ subsets: ['latin'], variable: '--font-inter', display: 'swap' });
 const mono = JetBrains_Mono({ subsets: ['latin'], variable: '--font-mono', display: 'swap' });
@@ -20,6 +21,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Spotlight />
         {children}
         <ChatWidget locale='es' />
+        <Analytics />
       </body>
     </html>
   );
